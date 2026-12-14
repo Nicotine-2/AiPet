@@ -3,6 +3,7 @@ import { ref } from 'vue'
 
 const props = defineProps({
   initialConfig: { type: Object, default: () => ({}) },
+  api: { type: Object, default: () => ({}) }, // 官方要求必须加上这个
 })
 const emit = defineEmits(['save', 'close'])
 

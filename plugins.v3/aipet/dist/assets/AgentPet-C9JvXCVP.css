@@ -1,0 +1,20 @@
+
+.ai-pet-circle[data-v-fc020d52] {
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  user-select: none;
+  overflow: hidden;
+  position: relative;
+}
+.pet-image[data-v-fc020d52] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
