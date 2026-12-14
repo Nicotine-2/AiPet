@@ -2,7 +2,7 @@
   "AiPet": {
     "name": "AI圆形助手",
     "description": "自定义大小、颜色和文字的 AI 快捷入口",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "author": "Nicotine-2",
     "repo": "https://github.com/Nicotine-2/AiPet",
     "icon": "https://raw.githubusercontent.com/Nicotine-2/AiPet/main/icons/aipet.png",
