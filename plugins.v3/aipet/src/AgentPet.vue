@@ -14,7 +14,7 @@ const props = defineProps({
       borderRadius: (props.config.radius ?? 50) + '%',
     }"
   >
-    <span>{{ props.config.text || 'AI' }}</span>
+    <span>{{ props.config.text || 'Ai' }}</span>
   </div>
 </template>
 
