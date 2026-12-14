@@ -10,12 +10,10 @@ export default defineConfig({
       filename: 'assets/remoteEntry.js',
       exposes: {
         './AgentPet': './src/AgentPet.vue',
+        './Config': './src/Config.vue',
       },
-      dts: false,
       shared: {
-        vue: { requiredVersion: false, import: false },
-        vuetify: { requiredVersion: false, import: false, singleton: true },
-        'vuetify/styles': { requiredVersion: false, import: false, singleton: true },
+        vue: { requiredVersion: false, import: false, singleton: true },
       },
     }),
   ],
@@ -23,28 +21,6 @@ export default defineConfig({
     target: 'esnext',
     minify: false,
     cssCodeSplit: true,
-  },
-  css: {
-    postcss: {
-      plugins: [
-        {
-          postcssPlugin: 'vuetify-filter',
-          Root(root) {
-            const sourcePath = root.source?.input?.file?.replaceAll('\\', '/') || ''
-            if (sourcePath.includes('/node_modules/vuetify/') ||
-                sourcePath.includes('/node_modules/@mdi/')) {
-              root.nodes = []
-              return
-            }
-            root.walkRules(rule => {
-              if (rule.selector &&
-                  (rule.selector.includes('.v-') || rule.selector.includes('.mdi-'))) {
-                rule.remove()
-              }
-            })
-          },
-        },
-      ],
-    },
-  },
+    emptyOutDir: true,
+  }
 })
