@@ -1,0 +1,10 @@
+{
+  "AiPet": {
+    "name": "AI圆形助手",
+    "description": "灰色圆形 AI 助手快捷入口",
+    "version": "1.0.0",
+    "author": "你的名字",
+    "repo": "https://github.com/你的用户名/你的仓库名",
+    "icon": "https://raw.githubusercontent.com/你的用户名/你的仓库名/main/icon.png"
+  }
+}
