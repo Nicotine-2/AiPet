@@ -3,6 +3,7 @@ import vue from '@vitejs/plugin-vue'
 import { federation } from '@module-federation/vite'
 
 export default defineConfig({
+  base: '/api/v1/plugin/file/aipet/dist/assets/',
   plugins: [
     vue(),
     federation({
