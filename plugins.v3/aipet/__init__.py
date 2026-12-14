@@ -4,10 +4,10 @@ from app.sdk.plugin import _PluginBase
 class AiPet(_PluginBase):
     plugin_name = "AI圆形助手"
     plugin_desc = "可自定义大小、颜色、文字或头像URL的 AI 快捷入口"
-    plugin_icon = "https://raw.githubusercontent.com/Nicotine-2/你的仓库名/main/icons/aipet.png"
+    plugin_icon = "https://raw.githubusercontent.com/Nicotine-2/AiPet/main/icons/aipet.png"
     plugin_version = "1.1.0"  # 版本号升级
-    plugin_author = "你的名字"
-    author_url = "https://github.com/你的用户名"
+    plugin_author = "Nicotine-2"
+    author_url = "https://github.com/Nicotine-2"
     plugin_config_prefix = "aipet_"
     plugin_order = 50
 
