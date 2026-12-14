@@ -6,7 +6,7 @@ class AiPet(_PluginBase):
     plugin_name = "AI圆形助手"
     plugin_desc = "自定义大小、颜色和文字的 AI 快捷入口"
     plugin_icon = "https://raw.githubusercontent.com/Nicotine-2/AiPet/main/icons/aipet.png"
-    plugin_version = "1.0.3"
+    plugin_version = "1.0.4"
     plugin_author = "Nicotine-2"
     author_url = "https://github.com/Nicotine-2"
     plugin_config_prefix = "aipet_v2_"
