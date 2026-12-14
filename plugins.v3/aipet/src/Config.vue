@@ -3,11 +3,17 @@ import { ref } from 'vue'
 
 const props = defineProps({
   initialConfig: { type: Object, default: () => ({}) },
-  api: { type: Object, default: () => ({}) }, // 官方要求必须加上这个
+  api: { type: Object, default: () => ({}) },
 })
 const emit = defineEmits(['save', 'close'])
 
-const config = ref({ ...props.initialConfig })
+// 直接取默认值
+const config = ref({
+  size: props.initialConfig?.size || 48,
+  color: props.initialConfig?.color || '#888888',
+  text: props.initialConfig?.text || 'AI',
+  image: props.initialConfig?.image || ''
+})
 
 function save() {
   emit('save', config.value)
@@ -15,17 +21,27 @@ function save() {
 </script>
 
 <template>
-  <div class="plugin-config">
-    <v-text-field v-model.number="config.size" label="圆形大小 (px)" type="number" class="mb-2" />
-    <v-text-field v-model="config.color" label="背景颜色 (如 #888888，有头像时被遮挡)" class="mb-2" />
-    <v-text-field v-model="config.text" label="文字内容 (无头像时显示)" class="mb-2" />
-    <v-text-field 
-      v-model="config.image" 
-      label="头像图片链接 (URL)" 
-      hint="填写后，图片将铺满圆形并遮挡文字"
-      persistent-hint
-      class="mb-4"
-    />
-    <v-btn color="primary" block @click="save">保存配置</v-btn>
+  <div style="padding: 20px; color: white; background: #333; border-radius: 8px;">
+    <h3>测试：设置面板已加载</h3>
+    <p>如果你能看见这行字，说明之前是 Vuetify 组件引起的崩溃。</p>
+    
+    <div style="margin-top: 20px;">
+      <label>大小：</label>
+      <input type="number" v-model.number="config.size" style="color: black;" />
+    </div>
+    <div style="margin-top: 10px;">
+      <label>颜色：</label>
+      <input type="text" v-model="config.color" style="color: black;" />
+    </div>
+    <div style="margin-top: 10px;">
+      <label>文字：</label>
+      <input type="text" v-model="config.text" style="color: black;" />
+    </div>
+    <div style="margin-top: 10px;">
+      <label>头像URL：</label>
+      <input type="text" v-model="config.image" style="color: black; width: 300px;" />
+    </div>
+
+    <button @click="save" style="margin-top: 20px; padding: 5px 15px; background: #2196F3; color: white; border: none; cursor: pointer;">保存配置</button>
   </div>
 </template>

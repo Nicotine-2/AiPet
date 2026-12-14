@@ -77,7 +77,7 @@ const cssAssetMap = {};
           await Promise.all([]);
           const importModule = await loadExposedModule(
             "./AgentPet",
-            () => __vitePreload(() => import('./AgentPet-DSU1sDbI.js'),true?__vite__mapDeps([0]):void 0)
+            () => __vitePreload(() => import('./AgentPet-BSKHGYDv.js'),true?__vite__mapDeps([0]):void 0)
           );
           const dependencyPending = importModule && importModule.__mf_remote_dependency_pending;
           if (dependencyPending && typeof dependencyPending.then === "function") {
@@ -98,7 +98,7 @@ const cssAssetMap = {};
           await Promise.all([]);
           const importModule = await loadExposedModule(
             "./Config",
-            () => __vitePreload(() => import('./Config-BpKvn_HT.js'),true?[]:void 0)
+            () => __vitePreload(() => import('./Config-DxoY8a0M.js'),true?[]:void 0)
           );
           const dependencyPending = importModule && importModule.__mf_remote_dependency_pending;
           if (dependencyPending && typeof dependencyPending.then === "function") {
@@ -346,7 +346,7 @@ for (const __mfShareKey of Object.keys(__mfModuleCache.share)) {
 
   async function getLocalSharedImportMap() {
     if (!localSharedImportMapPromise) {
-      localSharedImportMapPromise = retrySharedInit(() => __vitePreload(() => import('./_virtual_mf-localSharedImportMap___mfe_internal__AiPetPlugin__mf_owner__1-DfeotizR.js'),true?[]:void 0))
+      localSharedImportMapPromise = retrySharedInit(() => __vitePreload(() => import('./_virtual_mf-localSharedImportMap___mfe_internal__AiPetPlugin__mf_owner__1-CX7MdC4w.js'),true?[]:void 0))
         .catch((e) => { localSharedImportMapPromise = undefined; throw e; });
     }
     return localSharedImportMapPromise
@@ -1771,7 +1771,7 @@ export { getExposes as get, init };
 
 if (typeof document !== 'undefined' && document.head) {
   try {
-    for (const __mfWarmupPath of ["./_virtual_mf-localSharedImportMap___mfe_internal__AiPetPlugin__mf_owner__1-DfeotizR.js","./vite-preload-helper-BelkbqnE.js","./index-B1nV1cVU.js","./index-BB_rYZ9i.js"]) {
+    for (const __mfWarmupPath of ["./_virtual_mf-localSharedImportMap___mfe_internal__AiPetPlugin__mf_owner__1-CX7MdC4w.js","./vite-preload-helper-BelkbqnE.js","./index-B1nV1cVU.js","./index-BB_rYZ9i.js"]) {
       const __mfWarmupLink = document.createElement('link');
       __mfWarmupLink.rel = 'modulepreload';
       __mfWarmupLink.crossOrigin = '';
