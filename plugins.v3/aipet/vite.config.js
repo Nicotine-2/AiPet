@@ -26,7 +26,13 @@ export default defineConfig({
     minify: false,
     cssCodeSplit: true,
     emptyOutDir: true,
-    // 👇 加上下面这一段 lib 配置，告诉 Vite 按组件库模式打包，不再需要 index.html
+    rollupOptions: {
+      output: {
+        entryFileNames: 'assets/[name].js',
+        chunkFileNames: 'assets/[name].js',
+        assetFileNames: 'assets/[name].[ext]'
+      }
+    },
     lib: {
       entry: path.resolve(__dirname, 'src/Config.vue'),
       name: 'AiPetPlugin',
