@@ -1,12 +1,12 @@
 {
-  "AiPetTest": {
-    "name": "AI圆形助手",
-    "description": "可自定义大小、颜色、文字或头像URL的 AI 快捷入口",
-    "version": "1.0.0",
-    "author": "Nicotine-2",
-    "author_url": "https://github.com/Nicotine-2",
-    "repo": "https://github.com/Nicotine-2/AiPet",
-    "icon": "https://raw.githubusercontent.com/Nicotine-2/AiPet/main/icons/aipet.png",
-    "level": 1
-  }
+  "id": "aipettest",
+  "name": "AI圆形助手",
+  "description": "可自定义大小、颜色、文字或头像URL的 AI 快捷入口",
+  "version": "1.0.0",
+  "author": "Nicotine-2",
+  "author_url": "https://github.com/Nicotine-2",
+  "repo": "https://github.com/Nicotine-2/AiPet",
+  "icon": "https://raw.githubusercontent.com/Nicotine-2/AiPet/main/icons/aipet.png",
+  "level": 1,
+  "v3": true
 }
