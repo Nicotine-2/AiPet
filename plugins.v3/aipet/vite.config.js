@@ -1,21 +1,22 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
-import federation from '@originjs/vite-plugin-federation'
+import { federation } from '@module-federation/vite'
 
 export default defineConfig({
   plugins: [
     vue(),
     federation({
       name: 'AiPetPlugin',
-      filename: 'remoteEntry.js',
+      filename: 'assets/remoteEntry.js',
+      format: 'esm',
       exposes: {
         './AgentPet': './src/AgentPet.vue',
         './Config': './src/Config.vue',
       },
       shared: {
-        vue: { requiredVersion: false },
-        vuetify: { requiredVersion: false },
-        // 删除 'vuetify/styles' 这一项
+        vue: { requiredVersion: false, generate: false, singleton: true },
+        vuetify: { requiredVersion: false, generate: false, singleton: true },
+        'vuetify/styles': { requiredVersion: false, generate: false, singleton: true },
       },
     }),
   ],
