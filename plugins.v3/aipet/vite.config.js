@@ -15,7 +15,7 @@ export default defineConfig({
       shared: {
         vue: { requiredVersion: false },
         vuetify: { requiredVersion: false },
-        'vuetify/styles': { requiredVersion: false },
+        // 删除 'vuetify/styles' 这一项
       },
     }),
   ],
