@@ -77,7 +77,7 @@ const cssAssetMap = {};
           await Promise.all([]);
           const importModule = await loadExposedModule(
             "./AgentPet",
-            () => __vitePreload(() => import('./AgentPet-EdNeKLIA.js'),true?__vite__mapDeps([0]):void 0)
+            () => __vitePreload(() => import('./AgentPet-BRprqUMQ.js'),true?__vite__mapDeps([0]):void 0)
           );
           const dependencyPending = importModule && importModule.__mf_remote_dependency_pending;
           if (dependencyPending && typeof dependencyPending.then === "function") {
@@ -98,7 +98,7 @@ const cssAssetMap = {};
           await Promise.all([]);
           const importModule = await loadExposedModule(
             "./Config",
-            () => __vitePreload(() => import('./Config-qx8NxwGk.js'),true?[]:void 0)
+            () => __vitePreload(() => import('./Config-oFcLfm_4.js'),true?[]:void 0)
           );
           const dependencyPending = importModule && importModule.__mf_remote_dependency_pending;
           if (dependencyPending && typeof dependencyPending.then === "function") {
