@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/AgentPet-i4B0GH12.css"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/AgentPet-iqEBRRgf.css"])))=>i.map(i=>d[i]);
 import { _ as __vitePreload } from './vite-preload-helper-BelkbqnE.js';
 import { i as init$1 } from './index-B1nV1cVU.js';
 import { s as share } from './helpers-B5OYj75P.js';
@@ -77,7 +77,28 @@ const cssAssetMap = {};
           await Promise.all([]);
           const importModule = await loadExposedModule(
             "./AgentPet",
-            () => __vitePreload(() => import('./AgentPet-Dmr01eD6.js'),true?__vite__mapDeps([0]):void 0)
+            () => __vitePreload(() => import('./AgentPet-EdNeKLIA.js'),true?__vite__mapDeps([0]):void 0)
+          );
+          const dependencyPending = importModule && importModule.__mf_remote_dependency_pending;
+          if (dependencyPending && typeof dependencyPending.then === "function") {
+            await dependencyPending;
+          }
+          const exportModule = {};
+          Object.assign(exportModule, importModule);
+          
+          Object.defineProperty(exportModule, "__esModule", {
+            value: true,
+            enumerable: false
+          });
+          return exportModule
+        }
+      ,
+        "./Config": async () => {
+          await injectCssAssets("./Config");
+          await Promise.all([]);
+          const importModule = await loadExposedModule(
+            "./Config",
+            () => __vitePreload(() => import('./Config-qx8NxwGk.js'),true?[]:void 0)
           );
           const dependencyPending = importModule && importModule.__mf_remote_dependency_pending;
           if (dependencyPending && typeof dependencyPending.then === "function") {
@@ -104,7 +125,7 @@ const cssAssetMap = {};
     globalThis.__VUE_HMR_RUNTIME__ = { createRecord() {}, rerender() {}, reload() {} };
   }
   
-const __mfResolveGlobalKey = "__mf_init__virtual:mf:__mfe_internal__AiPetPlugin__mf_owner__146578048564235__mf_v__runtimeInit__mf_v__.js__";
+const __mfResolveGlobalKey = "__mf_init__virtual:mf:__mfe_internal__AiPetPlugin__mf_owner__165783563963303__mf_v__runtimeInit__mf_v__.js__";
 let __mfResolveState = globalThis[__mfResolveGlobalKey];
 if (!__mfResolveState) {
   let initResolve, initReject;
@@ -151,7 +172,7 @@ for (const __mfShareKey of Object.keys(__mfModuleCache.share)) {
   const shareScopeNames = Array.isArray("default") ? "default" : ["default"];
   const shareScopeName = "default";
   const mfName = "AiPetPlugin";
-  const __mfMaterializedShareBatches = [["vue","vuetify/styles"],["vuetify"]];
+  const __mfMaterializedShareBatches = [["vue"]];
   let localSharedImportMapPromise;
   let __mfLateBridgeShared;
   async function retrySharedInit(fn) {
@@ -325,7 +346,7 @@ for (const __mfShareKey of Object.keys(__mfModuleCache.share)) {
 
   async function getLocalSharedImportMap() {
     if (!localSharedImportMapPromise) {
-      localSharedImportMapPromise = retrySharedInit(() => __vitePreload(() => import('./_virtual_mf-localSharedImportMap___mfe_internal__AiPetPlugin__mf_owner__1-CA3q9MI0.js'),true?[]:void 0))
+      localSharedImportMapPromise = retrySharedInit(() => __vitePreload(() => import('./_virtual_mf-localSharedImportMap___mfe_internal__AiPetPlugin__mf_owner__1-DqlGVLGM.js'),true?[]:void 0))
         .catch((e) => { localSharedImportMapPromise = undefined; throw e; });
     }
     return localSharedImportMapPromise
@@ -1247,11 +1268,11 @@ for (const __mfShareKey of Object.keys(__mfModuleCache.share)) {
       }
     }
     
-    const __mfSeedOrder = ["vue","vuetify/styles","vuetify"];
+    const __mfSeedOrder = ["vue"];
     const __mfVersionFirstDeferredSeeds = new Set([]);
-    const __mfSeedBatches = [["vue","vuetify/styles"],["vuetify"]];
+    const __mfSeedBatches = [["vue"]];
     const __mfSeedIndex = new Map(__mfSeedOrder.map((pkg, index) => [pkg, index]));
-    const __mfSeedPrerequisites = {"2":[1]};
+    const __mfSeedPrerequisites = {};
     // A share is normally skipped here until the dev scanner has observed a real
     // import and set materialize. An import:false share has no local fallback
     // though, so on a cold request (materialize not set yet) it must still be
@@ -1750,7 +1771,7 @@ export { getExposes as get, init };
 
 if (typeof document !== 'undefined' && document.head) {
   try {
-    for (const __mfWarmupPath of ["./_virtual_mf-localSharedImportMap___mfe_internal__AiPetPlugin__mf_owner__1-CA3q9MI0.js","./index-B1nV1cVU.js","./index-BB_rYZ9i.js"]) {
+    for (const __mfWarmupPath of ["./_virtual_mf-localSharedImportMap___mfe_internal__AiPetPlugin__mf_owner__1-DqlGVLGM.js","./index-B1nV1cVU.js","./index-BB_rYZ9i.js"]) {
       const __mfWarmupLink = document.createElement('link');
       __mfWarmupLink.rel = 'modulepreload';
       __mfWarmupLink.crossOrigin = '';
